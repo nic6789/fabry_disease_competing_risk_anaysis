@@ -1,1 +1,3 @@
-# fabry_disease_competing_risk_anaysis
+# Fabry disease: Competing Risk analysis
+This repository contains the R code and RData related to my masters degree thesis, entitled "Assessing the role of ECG patterns in Anderson - Fabry Disease Patients". The variable of interest was time to the first major cardiac event. In order to account for the competing risk of death due to causes other than cardiovascular, the whole analysis was conducted in a competing risk framework. The main methodological reference is:
+P. Austin and J. Fine. “Practical Recommendations for Reporting Fine-Gray Model Analyses for Competing Risk Data”. In: Statistics in Medicine (2017).
